@@ -1,0 +1,19 @@
+(ps-print
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority medium
+   category CATEGORY
+   dump nil
+   description "Printing functions and utilities"
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (lpr ps-bdf ps-mule ps-print)
+   requires (REQUIRES)
+   type regular
+))

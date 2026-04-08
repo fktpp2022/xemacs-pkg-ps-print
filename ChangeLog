@@ -1,0 +1,163 @@
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.14 released.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.13 released.
+
+2014-05-13  Jerry James  <james@xemacs.org>
+
+	* .cvsignore: Remove.
+	* .hgignore: New file.
+
+2008-02-19  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.12 released.
+
+2004-12-06  Ben Wing  <ben@xemacs.org>
+
+	* Makefile:
+	* Makefile (REQUIRES):
+	text-modes depends on xemacs-base.
+
+2004-08-10  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.11 released.
+
+2004-07-25  Michael Sperber  <mike@xemacs.org>
+
+	* Makefile (ELCS): Include ps-mule.elc always, even when not
+	building for Mule: it's required.
+
+2004-03-08  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.10 released.
+
+2004-02-03  Robert Widhopf-Fenk
+
+	* ps-print.el (ps-do-despool): honor the return code and error
+	messages when calling ps-lpr-command, i.e. in case of an error 
+	we display the command line and error message instead of ignoring
+	it and displaying a misleading "Printing...done"!
+	
+2003-10-31  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.09 released.
+
+2003-03-09  Ben Wing  <ben@xemacs.org>
+
+	* Makefile:
+	Delete explicit compile:: and binkit: rules.
+	Don't add custom-load.elc to the list of generated elc's.
+	Include Local.rules.inc at the beginning for access to
+	BUILD_WITHOUT_MULE, and put the include of XEmacs.rules at the
+	end.
+	Move the include of XEmacs.rules to the end of the file.
+
+2002-11-29  Ben Wing  <ben@xemacs.org>
+
+	* .cvsignore: Remove files now handled automatically by CVS.
+	* Makefile: Use `compile' instead of hard-coded `all'.
+
+2002-10-15  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (srckit): Remove.
+
+2002-08-29  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.08 released.
+
+2002-08-27  Ville Skyttä  <scop@xemacs.org>
+
+	* ps-print.el: Check emacs-major-version in addition to
+	emacs-minor-version when deciding stuff at compile time.
+	This disables setq'ing ps-print-color-p to nil based on
+	wrong information, as well as defun's ps-color-device
+	as obviously meant on XEmacs >= 20.
+	(ps-print-color-p): Add autoload cookie to make
+	"Options->Printing->Color Printing" widget work.
+
+2002-08-05  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.07 released.
+
+2002-08-03  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile: Set DATA_FILES before including XEmacs.rules.
+
+2002-07-31  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.06 released.
+
+2002-07-30  Ville Skyttä  <scop@xemacs.org>
+
+	* ps-mule.el: Get rid of coding-system aliases.
+	(ps-mule-string-ascii): Use real XEmacs coding-system names.
+	(ps-mule-font-info-database-latin): Ditto.
+	(ps-mule-font-info-database-bdf): Ditto.
+	(ps-mule-encode-header-string): Ditto.
+
+2002-07-30  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.05 released.
+
+2002-07-22  Daiki Ueno  <daiki@xemacs.org>
+
+	* ps-mule.el: Add aliases for iso-latin-* coding systems.
+
+2002-06-10  Vin Shelton  <acs@xemacs.org>
+
+	* Makefile: Include XEmacs.rules before testing BUILD_WITHOUT_MULE
+
+2002-06-10  Mike Fabian <mfabian@suse.de>
+
+        * ps-mule.el (ps-mule-string-encoding): use find-coding-system
+	for XEmacs where coding-system-p is used in Emacs.
+	* ps-mule.el (ps-mule-begin-job): assume that
+	enable-multibyte-character is always t because this variable
+	exists only for compatibility with Emacs and does not change
+	the behaviour of XEmacs.
+	* ps-mule.el: define a few aliases for coding systems which
+	have different names in Emacs.
+	* ps-mule.el (ps-mule-font-info-database-ps):
+	use ps-mule-encode-8bit instead of ps-mule-encode-7bit for the
+	Korean Munhwa-Bold-KSC-EUC-H font.
+	* ps-mule.el (ps-mule-font-info-database-bdf):
+	prefer gulim24.bdf over hanglm24.bdf (looks better).
+	use ps-mule-encode-8bit instead of ps-mule-encode-7bit for the
+	chinese-sisheng bdf fonts.
+
+2002-04-24  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.04 released.
+
+	* ps-print.el (ps-page-dimensions-database): Add autoload cookie.
+
+2002-03-22  Adrian Aichner  <adrian@xemacs.org>
+
+	* lpr.el: Fix typo.
+
+2002-02-01  Björn Torkelsson  <torkel@pdc.kth.se>
+
+	* ps-print.el (ps-print-preprint-region): use region-active-p
+	instead of mark-active
+
+2002-01-14  Steve Youngs  <youngs@xemacs.org>
+
+	* package-info.in: Change package name from 'ps-print-nomule' to
+	'ps-print'. 
+
+	* Makefile (DATA_FILES): Make sure we only grab the *.ps files. 
+
+2002-01-05  Steve Youngs  <youngs@xemacs.org>
+
+	* lpr.el (lpr-windows-system): Add autoload cookie.
+	(lpr-lp-system): Ditto.
+
+2001-12-23  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile: Initial version.
+
+	* package-info.in: Initial version.
+
